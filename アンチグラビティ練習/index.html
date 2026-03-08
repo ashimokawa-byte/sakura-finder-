@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokyo Sakura Finder - 東京桜名所案内</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ffb7c5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+</head>
+<body>
+    <div class="sakura-bg"></div>
+    <header>
+        <div class="header-content">
+            <h1>Tokyo Sakura Finder</h1>
+            <p class="subtitle">東京の桜、美しき名所を巡る</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="場所、区、種類で検索..." autocomplete="off">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </div>
+        </section>
+
+        <section id="results-section" class="results-grid">
+            <!-- Cards will be injected here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Tokyo Sakura Finder</p>
+    </footer>
+
+    <template id="card-template">
+        <div class="spot-card">
+            <div class="card-image-container">
+                <img class="spot-image" src="" alt="Sakura Spot" loading="lazy">
+                <span class="spot-type"></span>
+            </div>
+            <div class="card-content">
+                <h2 class="spot-name"></h2>
+                <div class="spot-location">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span class="location-text"></span>
+                </div>
+                <p class="spot-description"></p>
+                
+                <div class="spot-meta">
+                    <span class="meta-badge badge-fee" title="入場料">
+                        <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20m-5-17h10a4 4 0 1 1 0 8H7a4 4 0 1 0 0 8h10"></path></svg>
+                        <span class="fee-text"></span>
+                    </span>
+                    <span class="meta-badge badge-lighting" title="ライトアップ">
+                        <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <span class="lighting-text"></span>
+                    </span>
+                    <span class="meta-badge badge-crowd" title="混雑度">
+                        <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        <span class="crowd-text"></span>
+                    </span>
+                </div>
+
+                <div class="spot-details">
+                    <div class="detail-item">
+                        <span class="label">時間:</span>
+                        <span class="hours-text"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">アクセス:</span>
+                        <span class="access-text"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">見頃:</span>
+                        <span class="best-time-text"></span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a href="#" class="map-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Googleマップで見る
+                    </a>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="app.js"></script>
+</body>
+</html>

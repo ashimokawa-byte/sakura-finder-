@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "目黒川",
+    "location": "目黒区",
+    "description": "約4kmにわたる桜並木。夜桜のライトアップも有名。",
+    "type": "River",
+    "access": "中目黒駅から徒歩すぐ",
+    "best_time": "3月下旬〜4月上旬"
+  },
+  {
+    "id": 2,
+    "name": "上野恩賜公園",
+    "location": "台東区",
+    "description": "江戸時代からの名所。約800本のソメイヨシノが咲き誇る。",
+    "type": "Park",
+    "access": "上野駅から徒歩すぐ",
+    "best_time": "3月下旬〜4月上旬"
+  },
+  {
+    "id": 3,
+    "name": "千鳥ヶ淵緑道",
+    "location": "千代田区",
+    "description": "皇居のお堀沿いに広がる桜のトンネル。ボートからの眺めも絶景。",
+    "type": "Moat",
+    "access": "九段下駅から徒歩5分",
+    "best_time": "3月下旬〜4月上旬"
+  },
+  {
+    "id": 4,
+    "name": "新宿御苑",
+    "location": "新宿区",
+    "description": "広大な庭園に多様な品種の桜。長い期間お花見が楽しめる。",
+    "type": "Garden",
+    "access": "新宿御苑前駅から徒歩5分",
+    "best_time": "2月中旬〜4月下旬"
+  },
+  {
+    "id": 5,
+    "name": "国営昭和記念公園",
+    "location": "立川市",
+    "description": "広大な敷地に約1,500本の桜。ゆったりとお花見ができる。",
+    "type": "Park",
+    "access": "立川駅から徒歩15分",
+    "best_time": "3月下旬〜4月上旬"
+  },
+  {
+    "id": 6,
+    "name": "六義園",
+    "location": "文京区",
+    "description": "しだれ桜が有名な大名庭園。幻想的なライトアップも魅力。",
+    "type": "Garden",
+    "access": "駒込駅から徒歩7分",
+    "best_time": "3月下旬"
+  },
+  {
+    "id": 7,
+    "name": "芝公園",
+    "location": "港区",
+    "description": "東京タワーを背景に桜を楽しめるフォトジェニックなスポット。",
+    "type": "Park",
+    "access": "御成門駅から徒歩すぐ",
+    "best_time": "3月下旬〜4月上旬"
+  }
+]
